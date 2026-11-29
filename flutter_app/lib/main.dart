@@ -1,11 +1,11 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart';\nimport 'core/app_theme.dart';
 
 void main() => runApp(const MKElectricalsApp());
 
 class MKElectricalsApp extends StatelessWidget {
   const MKElectricalsApp({super.key});
   @override
-  Widget build(BuildContext context) => MaterialApp(title: 'MK Electricals', debugShowCheckedModeBanner: false, theme: ThemeData(colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF123B67)), useMaterial3: true), home: const OperationsHome());
+  Widget build(BuildContext context) => MaterialApp(title: 'MK Electricals', debugShowCheckedModeBanner: false, theme: AppTheme.light(), home: const OperationsHome());
 }
 
 class OperationsHome extends StatelessWidget {
